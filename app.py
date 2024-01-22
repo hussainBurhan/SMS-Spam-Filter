@@ -5,6 +5,8 @@ from nltk.corpus import stopwords
 from nltk.stem import PorterStemmer
 import string
 
+import utils.transport
+import utils.session
 # Download NLTK stopwords data
 nltk.download('stopwords')
 
